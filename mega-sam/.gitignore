@@ -1,0 +1,59 @@
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Python bytecode / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs / caches
+*.log
+.cache/
+
+# Model checkpoints / weights (heavy binaries)
+*.pth
+*.pt
+*.ckpt
+*.tar.bz2
+*.tar.gz
+*.bin
+/checkpoints/
+/Depth-Anything/checkpoints/
+
+# Heavy intermediate per-frame outputs (not part of demo)
+/Depth-Anything/video_visualization/
+/UniDepth/outputs/
+
+# outputs/ : whole dir ignored — gns_droid.npz is 191MB (> GitHub 100MB limit)
+/outputs/
+
+# outputs_cvd/ : whole dir ignored — gns_sgd_cvd_hr.npz is 136MB (> 100MB)
+/outputs_cvd/
+
+# reconstructions/ : keep only the gns example, drop the >100MB file inside it
+/reconstructions/*
+!/reconstructions/gns/
+/reconstructions/gns/disps.npy
+
+# cache_flow/ : keep only the gns example, drop the >100MB file inside it
+/cache_flow/*
+!/cache_flow/gns/
+/cache_flow/gns/flows.npy

@@ -1,0 +1,67 @@
+# Editors / OS
+.vscode/
+.idea/
+**/.DS_Store
+*.swp
+*.swo
+
+# Claude
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Python bytecode / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+MANIFEST
+.Python
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+profile_default/
+ipython_config.py
+.python-version
+
+# Logs / cache
+*.log
+.cache/
+
+# Model weights / large blobs
+data/pretrain/*.pth
+data/pretrain/*.pth.tar
+data/pretrain/*.ckpt
+data/pretrain/*/*.ckpt
+data/smpl/SMPL_*.pkl
+data/*.pkl
+*.bin
+
+# Default-ignored demo videos at top level (gns.mp4 stays — no rule excludes it)
+example_video.mov
+example_video.mp4
+
+# Results: keep ONLY the gns example, drop the heavy re-extractable frame cache
+results/*
+!results/gns/
+results/gns/images/
+
+# Per-frame extracted inputs for other examples
+example_video/
